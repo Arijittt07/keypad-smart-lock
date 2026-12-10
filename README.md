@@ -1,1 +1,0 @@
-# keypad-smart-lock

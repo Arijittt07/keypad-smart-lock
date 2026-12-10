@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "author": "Anonymous maker",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 135, "left": -48.6, "attrs": {} },
+    { "type": "wokwi-membrane-keypad", "id": "keypad1", "top": -357.2, "left": -4, "attrs": {} },
+    {
+      "type": "wokwi-lcd1602",
+      "id": "lcd1",
+      "top": 419.2,
+      "left": 236,
+      "attrs": { "pins": "i2c" }
+    },
+    { "type": "wokwi-servo", "id": "servo1", "top": 122.8, "left": 364.8, "attrs": {} },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz1",
+      "top": 12,
+      "left": -94.2,
+      "attrs": { "volume": "0.1" }
+    }
+  ],
+  "connections": [
+    [ "keypad1:C4", "uno:2", "green", [ "v19.2", "h47.7" ] ],
+    [ "keypad1:C3", "uno:3", "green", [ "v28.8", "h47.85" ] ],
+    [ "keypad1:C2", "uno:4", "green", [ "v38.4", "h48" ] ],
+    [ "keypad1:C1", "uno:5", "green", [ "v48", "h57.5" ] ],
+    [ "keypad1:R4", "uno:6", "green", [ "v57.6", "h47.8" ] ],
+    [ "keypad1:R3", "uno:7", "green", [ "v67.2", "h47.7" ] ],
+    [ "keypad1:R2", "uno:8", "green", [ "v76.8", "h57.2" ] ],
+    [ "keypad1:R1", "uno:9", "green", [ "v86.4", "h48" ] ],
+    [ "lcd1:GND", "uno:GND.3", "black", [ "h0" ] ],
+    [ "lcd1:VCC", "uno:5V", "red", [ "h0" ] ],
+    [ "lcd1:SDA", "uno:A4", "green", [ "h0" ] ],
+    [ "lcd1:SCL", "uno:A5", "green", [ "h0" ] ],
+    [ "servo1:PWM", "uno:10", "green", [ "h-28.8", "v-95.8", "h-250.3" ] ],
+    [ "servo1:V+", "uno:5V", "red", [ "v172.9", "h-272.6" ] ],
+    [ "servo1:GND", "uno:GND.1", "black", [ "v-86.4", "h-317.1" ] ],
+    [ "bz1:2", "uno:12", "green", [ "h123.9" ] ],
+    [ "bz1:1", "uno:GND.1", "green", [ "v19.2", "h114.9" ] ]
+  ],
+  "dependencies": {}
+}
